@@ -9,13 +9,6 @@ Referenced the 2016 "Setting up the Axis Camera"
 7. Copy IP number next to green light *May have to open and close a few times
 8. Paste into web search and follow the screen steps live (WPI Lib directions: http://wpilib.screenstepslive.com/s/4485/m/24194/l/144985-configuring-an-axis-camera)   
 
-Camera 1: 
-
-IP address: "10.49.15.11"
-Host Name: "axis-camera1"
-Username: FRC
-Password: FRC
-
 
 Camera 2:
 
