@@ -1,10 +1,10 @@
 Referenced the 2016 "Setting up the Axis Camera"
 
-1. Plug in ethernet chord between computer and axis camera. *turn wifi off 
+1. Plug in ethernet cord between computer and axis camera. **Turn WiFi off**
 2. Need to have "National Instruments" files
-3. --> LabVIEW 2016
-4. --> project
-5. --> Axis Camera Tool
+   1. LabVIEW 2016
+   2. project
+   3. Axis Camera Tool
 6. Open file "AxisCameraSetup"
 7. Copy IP number next to green light *May have to open and close a few times
 8. Paste into web search and follow the screen steps live (WPI Lib directions: http://wpilib.screenstepslive.com/s/4485/m/24194/l/144985-configuring-an-axis-camera)   
